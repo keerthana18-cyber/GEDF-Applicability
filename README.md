@@ -52,10 +52,4 @@ Given `(a0, a1, a2, a3)`:
 7. Cross-checks the result against the factorization
    `f(u) = a3(u-R0)[(u-R0)^2 - mu^2]` (Theorem 5.1) when applicable.
 
-## Citing
 
-If you use this tool, please cite the accompanying paper:
-
-N. Keerthana, V. Umapathi, N. Annapoorani, "A Mathematical
-Characterization of the Applicability of the Generalized Exponential
-Differential Function Method."
